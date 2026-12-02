@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:33:45.479Z",
+  "updatedAt": "2026-12-02T00:33:53.195Z",
   "season": "2026-27",
   "seasonYear": 2027,
   "rounds": [
@@ -3913,12 +3913,12 @@
         },
         {
           "teamId": "64125",
-          "player": "Adem Zorgane",
+          "player": "Raul Florucz",
           "minute": "120+5'"
         },
         {
           "teamId": "64125",
-          "player": "Raul Florucz",
+          "player": "Adem Zorgane",
           "minute": "120+5'"
         }
       ]
