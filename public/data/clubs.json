@@ -114,7 +114,7 @@
       },
       {
         "name": "Raphinha",
-        "goals": 23
+        "goals": 24
       }
     ]
   },
@@ -263,7 +263,7 @@
       },
       {
         "name": "Nicolò Tresoldi",
-        "goals": 8
+        "goals": 9
       },
       {
         "name": "Gert Verheyen",
@@ -475,6 +475,23 @@
       }
     ]
   },
+  "LASK": {
+    "logo": "images/clubs/lask.png",
+    "topScorers": [
+      {
+        "name": "Florian Flecker",
+        "goals": 2
+      },
+      {
+        "name": "Kasper Jørgensen",
+        "goals": 2
+      },
+      {
+        "name": "Robert Ljubičić",
+        "goals": 2
+      }
+    ]
+  },
   "Leeds United": {
     "logo": "images/clubs/leeds-united.png",
     "topScorers": [
@@ -548,7 +565,7 @@
     "topScorers": [
       {
         "name": "Erling Haaland",
-        "goals": 39
+        "goals": 40
       },
       {
         "name": "Sergio Agüero",
@@ -862,6 +879,23 @@
       }
     ]
   },
+  "Slavia Praha": {
+    "logo": "images/clubs/slavia-praha.png",
+    "topScorers": [
+      {
+        "name": "Danijel Šturm",
+        "goals": 2
+      },
+      {
+        "name": "David Jurásek",
+        "goals": 2
+      },
+      {
+        "name": "Oskar Kubiak",
+        "goals": 2
+      }
+    ]
+  },
   "Sporting CP": {
     "logo": "images/clubs/sporting-cp.png",
     "topScorers": [
@@ -892,6 +926,23 @@
       },
       {
         "name": "Nica Panduru",
+        "goals": 3
+      }
+    ]
+  },
+  "Stuttgart": {
+    "logo": "images/clubs/stuttgart.png",
+    "topScorers": [
+      {
+        "name": "Ermedin Demirović",
+        "goals": 5
+      },
+      {
+        "name": "Jamie Leweling",
+        "goals": 3
+      },
+      {
+        "name": "Kevin Kuranyi",
         "goals": 3
       }
     ]
@@ -930,20 +981,20 @@
       }
     ]
   },
-  "Villarreal": {
-    "logo": "images/clubs/villarreal.png",
+  "Viking": {
+    "logo": "images/clubs/viking.png",
     "topScorers": [
       {
-        "name": "Arnaut Danjuma",
-        "goals": 6
+        "name": "Peter Christiansen",
+        "goals": 3
       },
       {
-        "name": "Joseba Llorente",
-        "goals": 4
+        "name": "Erik Botheim",
+        "goals": 2
       },
       {
-        "name": "Tani Oluwaseyi",
-        "goals": 4
+        "name": "Gianni Stensness",
+        "goals": 2
       }
     ]
   }
