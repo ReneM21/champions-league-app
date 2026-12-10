@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T19:32:13.215Z",
+  "updatedAt": "2026-12-10T21:30:38.532Z",
   "source": "https://www.uefa.com/uefachampionsleague/history/",
   "players": {
     "cristiano-ronaldo": {
@@ -600,8 +600,8 @@
         {
           "season": "2026-27",
           "club": "Real Madrid",
-          "matches": 5,
-          "goals": 6,
+          "matches": 6,
+          "goals": 8,
           "assists": 2
         }
       ]
@@ -2506,29 +2506,9 @@
     "2026-27": {
       "topScorers": [
         {
-          "name": "Erling Haaland",
-          "club": "Manchester City",
-          "goals": 6
-        },
-        {
           "name": "Kylian Mbappé",
           "club": "Real Madrid",
-          "goals": 6
-        },
-        {
-          "name": "Luis Suárez",
-          "club": "Sporting CP",
-          "goals": 6
-        },
-        {
-          "name": "Nicolò Tresoldi",
-          "club": "Club Brugge",
-          "goals": 6
-        },
-        {
-          "name": "Tasos Douvikas",
-          "club": "Como",
-          "goals": 6
+          "goals": 8
         }
       ],
       "topAssists": [
@@ -2550,14 +2530,14 @@
     "season": "2026-27",
     "scorers": [
       {
-        "name": "Erling Haaland",
-        "club": "Manchester City",
-        "goals": 6,
-        "matches": 5
-      },
-      {
         "name": "Kylian Mbappé",
         "club": "Real Madrid",
+        "goals": 8,
+        "matches": 6
+      },
+      {
+        "name": "Erling Haaland",
+        "club": "Manchester City",
         "goals": 6,
         "matches": 5
       },
@@ -2592,16 +2572,16 @@
         "matches": 6
       },
       {
+        "name": "Serhou Guirassy",
+        "club": "Borussia Dortmund",
+        "goals": 5,
+        "matches": 6
+      },
+      {
         "name": "Harry Kane",
         "club": "Bayern München",
         "goals": 4,
         "matches": 4
-      },
-      {
-        "name": "Ermedin Demirović",
-        "club": "Stuttgart",
-        "goals": 4,
-        "matches": 5
       },
       {
         "name": "Fabián Ruiz",
@@ -2615,7 +2595,7 @@
         "name": "Arda Güler",
         "club": "Real Madrid",
         "assists": 5,
-        "matches": 3
+        "matches": 4
       },
       {
         "name": "Nico Paz",
@@ -2660,16 +2640,16 @@
         "matches": 4
       },
       {
-        "name": "Kostas Tsimikas",
-        "club": "Liverpool",
+        "name": "Ayoze Pérez",
+        "club": "Villarreal",
         "assists": 3,
-        "matches": 4
+        "matches": 5
       },
       {
-        "name": "Yvan Dibango",
-        "club": "LASK",
+        "name": "Iliman Ndiaye",
+        "club": "Manchester City",
         "assists": 3,
-        "matches": 4
+        "matches": 5
       }
     ]
   }

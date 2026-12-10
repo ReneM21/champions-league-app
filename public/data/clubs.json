@@ -199,7 +199,7 @@
       },
       {
         "name": "Serhou Guirassy",
-        "goals": 21
+        "goals": 22
       }
     ]
   },
@@ -472,23 +472,6 @@
       {
         "name": "Paulo Dybala",
         "goals": 18
-      }
-    ]
-  },
-  "LASK": {
-    "logo": "images/clubs/lask.png",
-    "topScorers": [
-      {
-        "name": "Florian Flecker",
-        "goals": 2
-      },
-      {
-        "name": "Kasper Jørgensen",
-        "goals": 2
-      },
-      {
-        "name": "Robert Ljubičić",
-        "goals": 2
       }
     ]
   },
@@ -930,23 +913,6 @@
       }
     ]
   },
-  "Stuttgart": {
-    "logo": "images/clubs/stuttgart.png",
-    "topScorers": [
-      {
-        "name": "Ermedin Demirović",
-        "goals": 5
-      },
-      {
-        "name": "Jamie Leweling",
-        "goals": 3
-      },
-      {
-        "name": "Kevin Kuranyi",
-        "goals": 3
-      }
-    ]
-  },
   "Tottenham Hotspur": {
     "logo": "images/clubs/tottenham-hotspur.png",
     "topScorers": [
@@ -995,6 +961,23 @@
       {
         "name": "Gianni Stensness",
         "goals": 2
+      }
+    ]
+  },
+  "Villarreal": {
+    "logo": "images/clubs/villarreal.png",
+    "topScorers": [
+      {
+        "name": "Arnaut Danjuma",
+        "goals": 6
+      },
+      {
+        "name": "Georges Mikautadze",
+        "goals": 4
+      },
+      {
+        "name": "Joseba Llorente",
+        "goals": 4
       }
     ]
   }

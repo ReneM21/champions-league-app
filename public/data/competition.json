@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T19:30:24.454Z",
+  "updatedAt": "2026-12-10T21:28:41.358Z",
   "sources": [
     "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
     "https://en.wikipedia.org/wiki/European_Cup_and_UEFA_Champions_League_records_and_statistics",
@@ -1448,13 +1448,13 @@
       "rank": 1,
       "club": "Real Madrid",
       "seasons": 57,
-      "played": 522,
-      "won": 316,
+      "played": 523,
+      "won": 317,
       "drawn": 85,
       "lost": 121,
-      "goalsFor": 1155,
-      "goalsAgainst": 586,
-      "points": 717
+      "goalsFor": 1159,
+      "goalsAgainst": 588,
+      "points": 719
     },
     {
       "rank": 2,
@@ -1508,12 +1508,12 @@
       "rank": 6,
       "club": "Liverpool",
       "seasons": 30,
-      "played": 275,
+      "played": 276,
       "won": 161,
       "drawn": 50,
-      "lost": 64,
-      "goalsFor": 531,
-      "goalsAgainst": 257,
+      "lost": 65,
+      "goalsFor": 532,
+      "goalsAgainst": 259,
       "points": 372
     },
     {
@@ -1544,36 +1544,36 @@
       "rank": 9,
       "club": "Porto",
       "seasons": 39,
-      "played": 282,
-      "won": 128,
+      "played": 283,
+      "won": 129,
       "drawn": 61,
       "lost": 93,
-      "goalsFor": 418,
-      "goalsAgainst": 320,
-      "points": 317
+      "goalsFor": 420,
+      "goalsAgainst": 321,
+      "points": 319
     },
     {
       "rank": 10,
       "club": "Arsenal",
       "seasons": 25,
-      "played": 245,
+      "played": 246,
       "won": 129,
       "drawn": 53,
-      "lost": 63,
-      "goalsFor": 421,
-      "goalsAgainst": 247,
+      "lost": 64,
+      "goalsFor": 423,
+      "goalsAgainst": 251,
       "points": 311
     },
     {
       "rank": 11,
       "club": "Inter de Milán",
       "seasons": 28,
-      "played": 243,
+      "played": 244,
       "won": 120,
       "drawn": 60,
-      "lost": 63,
-      "goalsFor": 353,
-      "goalsAgainst": 245,
+      "lost": 64,
+      "goalsFor": 354,
+      "goalsAgainst": 247,
       "points": 300
     },
     {
@@ -1640,37 +1640,37 @@
       "rank": 17,
       "club": "Borussia Dortmund",
       "seasons": 25,
-      "played": 212,
-      "won": 103,
+      "played": 213,
+      "won": 104,
       "drawn": 41,
       "lost": 68,
-      "goalsFor": 365,
-      "goalsAgainst": 271,
-      "points": 247
+      "goalsFor": 367,
+      "goalsAgainst": 272,
+      "points": 249
     },
     {
       "rank": 18,
       "club": "Atlético de Madrid",
       "seasons": 22,
-      "played": 201,
+      "played": 202,
       "won": 98,
-      "drawn": 48,
+      "drawn": 49,
       "lost": 55,
-      "goalsFor": 312,
-      "goalsAgainst": 212,
-      "points": 244
+      "goalsFor": 313,
+      "goalsAgainst": 213,
+      "points": 245
     },
     {
       "rank": 19,
       "club": "PSV Eindhoven",
       "seasons": 34,
-      "played": 224,
+      "played": 225,
       "won": 82,
-      "drawn": 55,
+      "drawn": 56,
       "lost": 87,
-      "goalsFor": 315,
-      "goalsAgainst": 305,
-      "points": 219
+      "goalsFor": 316,
+      "goalsAgainst": 306,
+      "points": 220
     },
     {
       "rank": 20,
@@ -3450,7 +3450,7 @@
         "rank": 5,
         "manager": "José Mourinho",
         "nation": "Portugal",
-        "matches": 159,
+        "matches": 160,
         "years": "2001-",
         "clubs": [
           {
@@ -3467,7 +3467,7 @@
           },
           {
             "club": "Real Madrid",
-            "detail": "38"
+            "detail": "39"
           },
           {
             "club": "Manchester United",
@@ -3487,12 +3487,12 @@
         "rank": 6,
         "manager": "Diego Simeone",
         "nation": "Argentina",
-        "matches": 132,
+        "matches": 133,
         "years": "2013-",
         "clubs": [
           {
             "club": "Atlético de Madrid",
-            "detail": "132"
+            "detail": "133"
           }
         ]
       },
