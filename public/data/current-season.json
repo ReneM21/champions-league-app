@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T19:32:16.037Z",
+  "updatedAt": "2026-12-10T06:10:08.515Z",
   "season": "2026-27",
   "seasonYear": 2027,
   "rounds": [
@@ -33,10 +33,31 @@
     {
       "round": "2002239",
       "name": "League",
-      "official": false,
+      "official": true,
       "rows": [
         {
           "rank": 1,
+          "team": "50051",
+          "played": 6,
+          "won": 6,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 22,
+          "goalsAgainst": 10,
+          "goalDifference": 12,
+          "points": 18,
+          "trend": "same",
+          "live": false,
+          "form": [
+            "G",
+            "G",
+            "G",
+            "G",
+            "G"
+          ]
+        },
+        {
+          "rank": 2,
           "team": "50080",
           "played": 6,
           "won": 5,
@@ -51,27 +72,6 @@
           "form": [
             "G",
             "P",
-            "G",
-            "G",
-            "G"
-          ]
-        },
-        {
-          "rank": 2,
-          "team": "50051",
-          "played": 5,
-          "won": 5,
-          "drawn": 0,
-          "lost": 0,
-          "goalsFor": 18,
-          "goalsAgainst": 8,
-          "goalDifference": 10,
-          "points": 15,
-          "trend": "down",
-          "live": false,
-          "form": [
-            "G",
-            "G",
             "G",
             "G",
             "G"
@@ -110,13 +110,13 @@
           "goalDifference": 14,
           "points": 13,
           "trend": "down",
-          "live": true,
+          "live": false,
           "form": [
-            "G",
             "P",
             "G",
             "G",
-            "G"
+            "G",
+            "E"
           ]
         },
         {
@@ -131,55 +131,55 @@
           "goalDifference": 4,
           "points": 13,
           "trend": "up",
-          "live": true,
+          "live": false,
           "form": [
             "G",
             "G",
-            "G",
             "P",
-            "G"
+            "G",
+            "E"
           ]
         },
         {
           "rank": 6,
+          "team": "52758",
+          "played": 6,
+          "won": 4,
+          "drawn": 1,
+          "lost": 1,
+          "goalsFor": 10,
+          "goalsAgainst": 7,
+          "goalDifference": 3,
+          "points": 13,
+          "trend": "up",
+          "live": false,
+          "form": [
+            "P",
+            "G",
+            "G",
+            "E",
+            "G"
+          ]
+        },
+        {
+          "rank": 7,
           "team": "7889",
-          "played": 5,
+          "played": 6,
           "won": 4,
           "drawn": 0,
-          "lost": 1,
-          "goalsFor": 17,
-          "goalsAgainst": 10,
-          "goalDifference": 7,
+          "lost": 2,
+          "goalsFor": 18,
+          "goalsAgainst": 12,
+          "goalDifference": 6,
           "points": 12,
           "trend": "down",
           "live": false,
           "form": [
             "G",
             "G",
-            "G",
             "P",
-            "G"
-          ]
-        },
-        {
-          "rank": 7,
-          "team": "52280",
-          "played": 5,
-          "won": 3,
-          "drawn": 2,
-          "lost": 0,
-          "goalsFor": 9,
-          "goalsAgainst": 4,
-          "goalDifference": 5,
-          "points": 11,
-          "trend": "same",
-          "live": false,
-          "form": [
             "G",
-            "G",
-            "E",
-            "G",
-            "E"
+            "P"
           ]
         },
         {
@@ -205,6 +205,27 @@
         },
         {
           "rank": 9,
+          "team": "52280",
+          "played": 6,
+          "won": 3,
+          "drawn": 2,
+          "lost": 1,
+          "goalsFor": 11,
+          "goalsAgainst": 8,
+          "goalDifference": 3,
+          "points": 11,
+          "trend": "down",
+          "live": false,
+          "form": [
+            "G",
+            "E",
+            "G",
+            "E",
+            "P"
+          ]
+        },
+        {
+          "rank": 10,
           "team": "52683",
           "played": 6,
           "won": 3,
@@ -225,7 +246,7 @@
           ]
         },
         {
-          "rank": 10,
+          "rank": 11,
           "team": "52919",
           "played": 6,
           "won": 3,
@@ -243,27 +264,6 @@
             "G",
             "E",
             "P"
-          ]
-        },
-        {
-          "rank": 11,
-          "team": "52758",
-          "played": 5,
-          "won": 3,
-          "drawn": 1,
-          "lost": 1,
-          "goalsFor": 8,
-          "goalsAgainst": 6,
-          "goalDifference": 2,
-          "points": 10,
-          "trend": "down",
-          "live": false,
-          "form": [
-            "G",
-            "P",
-            "G",
-            "G",
-            "E"
           ]
         },
         {
@@ -290,15 +290,36 @@
         {
           "rank": 13,
           "team": "50138",
-          "played": 5,
+          "played": 6,
           "won": 3,
           "drawn": 0,
-          "lost": 2,
-          "goalsFor": 10,
-          "goalsAgainst": 6,
-          "goalDifference": 4,
+          "lost": 3,
+          "goalsFor": 11,
+          "goalsAgainst": 8,
+          "goalDifference": 3,
           "points": 9,
           "trend": "down",
+          "live": false,
+          "form": [
+            "P",
+            "G",
+            "G",
+            "G",
+            "P"
+          ]
+        },
+        {
+          "rank": 14,
+          "team": "50064",
+          "played": 6,
+          "won": 3,
+          "drawn": 0,
+          "lost": 3,
+          "goalsFor": 9,
+          "goalsAgainst": 8,
+          "goalDifference": 1,
+          "points": 9,
+          "trend": "up",
           "live": false,
           "form": [
             "P",
@@ -309,7 +330,7 @@
           ]
         },
         {
-          "rank": 14,
+          "rank": 15,
           "team": "50043",
           "played": 6,
           "won": 3,
@@ -330,7 +351,7 @@
           ]
         },
         {
-          "rank": 15,
+          "rank": 16,
           "team": "70691",
           "played": 6,
           "won": 3,
@@ -351,7 +372,28 @@
           ]
         },
         {
-          "rank": 16,
+          "rank": 17,
+          "team": "52692",
+          "played": 6,
+          "won": 2,
+          "drawn": 3,
+          "lost": 1,
+          "goalsFor": 9,
+          "goalsAgainst": 13,
+          "goalDifference": -4,
+          "points": 9,
+          "trend": "down",
+          "live": false,
+          "form": [
+            "P",
+            "E",
+            "G",
+            "G",
+            "E"
+          ]
+        },
+        {
+          "rank": 18,
           "team": "50037",
           "played": 6,
           "won": 2,
@@ -372,7 +414,28 @@
           ]
         },
         {
-          "rank": 17,
+          "rank": 19,
+          "team": "50124",
+          "played": 6,
+          "won": 2,
+          "drawn": 2,
+          "lost": 2,
+          "goalsFor": 7,
+          "goalsAgainst": 6,
+          "goalDifference": 1,
+          "points": 8,
+          "trend": "down",
+          "live": false,
+          "form": [
+            "G",
+            "E",
+            "P",
+            "G",
+            "E"
+          ]
+        },
+        {
+          "rank": 20,
           "team": "52682",
           "played": 6,
           "won": 2,
@@ -382,7 +445,7 @@
           "goalsAgainst": 11,
           "goalDifference": 0,
           "points": 8,
-          "trend": "up",
+          "trend": "down",
           "live": false,
           "form": [
             "P",
@@ -393,28 +456,7 @@
           ]
         },
         {
-          "rank": 18,
-          "team": "52692",
-          "played": 5,
-          "won": 2,
-          "drawn": 2,
-          "lost": 1,
-          "goalsFor": 7,
-          "goalsAgainst": 11,
-          "goalDifference": -4,
-          "points": 8,
-          "trend": "down",
-          "live": false,
-          "form": [
-            "E",
-            "P",
-            "E",
-            "G",
-            "G"
-          ]
-        },
-        {
-          "rank": 19,
+          "rank": 21,
           "team": "52707",
           "played": 6,
           "won": 2,
@@ -425,59 +467,59 @@
           "goalDifference": 2,
           "points": 7,
           "trend": "up",
-          "live": true,
-          "form": [
-            "E",
-            "G",
-            "P",
-            "P",
-            "P"
-          ]
-        },
-        {
-          "rank": 20,
-          "team": "50107",
-          "played": 5,
-          "won": 2,
-          "drawn": 1,
-          "lost": 2,
-          "goalsFor": 7,
-          "goalsAgainst": 6,
-          "goalDifference": 1,
-          "points": 7,
-          "trend": "down",
           "live": false,
           "form": [
             "G",
-            "G",
-            "E",
             "P",
-            "P"
-          ]
-        },
-        {
-          "rank": 21,
-          "team": "50124",
-          "played": 5,
-          "won": 2,
-          "drawn": 1,
-          "lost": 2,
-          "goalsFor": 6,
-          "goalsAgainst": 5,
-          "goalDifference": 1,
-          "points": 7,
-          "trend": "down",
-          "live": false,
-          "form": [
             "P",
-            "G",
-            "E",
             "P",
             "G"
           ]
         },
         {
           "rank": 22,
+          "team": "63405",
+          "played": 6,
+          "won": 2,
+          "drawn": 1,
+          "lost": 3,
+          "goalsFor": 12,
+          "goalsAgainst": 12,
+          "goalDifference": 0,
+          "points": 7,
+          "trend": "down",
+          "live": false,
+          "form": [
+            "P",
+            "G",
+            "G",
+            "P",
+            "E"
+          ]
+        },
+        {
+          "rank": 23,
+          "team": "50107",
+          "played": 6,
+          "won": 2,
+          "drawn": 1,
+          "lost": 3,
+          "goalsFor": 7,
+          "goalsAgainst": 7,
+          "goalDifference": 0,
+          "points": 7,
+          "trend": "down",
+          "live": false,
+          "form": [
+            "G",
+            "E",
+            "P",
+            "P",
+            "P"
+          ]
+        },
+        {
+          "rank": 24,
           "team": "52319",
           "played": 6,
           "won": 2,
@@ -498,7 +540,7 @@
           ]
         },
         {
-          "rank": 23,
+          "rank": 25,
           "team": "50136",
           "played": 6,
           "won": 2,
@@ -519,7 +561,7 @@
           ]
         },
         {
-          "rank": 24,
+          "rank": 26,
           "team": "2603790",
           "played": 6,
           "won": 2,
@@ -540,28 +582,49 @@
           ]
         },
         {
-          "rank": 25,
-          "team": "59333",
-          "played": 5,
+          "rank": 27,
+          "team": "75797",
+          "played": 6,
           "won": 2,
           "drawn": 1,
-          "lost": 2,
-          "goalsFor": 5,
-          "goalsAgainst": 9,
+          "lost": 3,
+          "goalsFor": 7,
+          "goalsAgainst": 11,
           "goalDifference": -4,
           "points": 7,
-          "trend": "down",
+          "trend": "up",
           "live": false,
           "form": [
             "P",
-            "G",
             "P",
             "E",
+            "G",
             "G"
           ]
         },
         {
-          "rank": 26,
+          "rank": 28,
+          "team": "59333",
+          "played": 6,
+          "won": 2,
+          "drawn": 1,
+          "lost": 3,
+          "goalsFor": 5,
+          "goalsAgainst": 13,
+          "goalDifference": -8,
+          "points": 7,
+          "trend": "down",
+          "live": false,
+          "form": [
+            "G",
+            "P",
+            "E",
+            "G",
+            "P"
+          ]
+        },
+        {
+          "rank": 29,
           "team": "50137",
           "played": 6,
           "won": 1,
@@ -582,49 +645,49 @@
           ]
         },
         {
-          "rank": 27,
-          "team": "63405",
-          "played": 5,
+          "rank": 30,
+          "team": "52277",
+          "played": 6,
           "won": 2,
           "drawn": 0,
-          "lost": 3,
-          "goalsFor": 10,
-          "goalsAgainst": 10,
-          "goalDifference": 0,
+          "lost": 4,
+          "goalsFor": 9,
+          "goalsAgainst": 19,
+          "goalDifference": -10,
           "points": 6,
-          "trend": "down",
-          "live": false,
-          "form": [
-            "P",
-            "P",
-            "G",
-            "G",
-            "P"
-          ]
-        },
-        {
-          "rank": 28,
-          "team": "50064",
-          "played": 5,
-          "won": 2,
-          "drawn": 0,
-          "lost": 3,
-          "goalsFor": 7,
-          "goalsAgainst": 7,
-          "goalDifference": 0,
-          "points": 6,
-          "trend": "down",
+          "trend": "up",
           "live": false,
           "form": [
             "P",
             "P",
             "P",
-            "G",
+            "P",
             "G"
           ]
         },
         {
-          "rank": 29,
+          "rank": 31,
+          "team": "50062",
+          "played": 6,
+          "won": 1,
+          "drawn": 2,
+          "lost": 3,
+          "goalsFor": 5,
+          "goalsAgainst": 10,
+          "goalDifference": -5,
+          "points": 5,
+          "trend": "down",
+          "live": false,
+          "form": [
+            "P",
+            "G",
+            "P",
+            "P",
+            "E"
+          ]
+        },
+        {
+          "rank": 32,
           "team": "52498",
           "played": 6,
           "won": 1,
@@ -645,49 +708,7 @@
           ]
         },
         {
-          "rank": 30,
-          "team": "75797",
-          "played": 5,
-          "won": 1,
-          "drawn": 1,
-          "lost": 3,
-          "goalsFor": 6,
-          "goalsAgainst": 11,
-          "goalDifference": -5,
-          "points": 4,
-          "trend": "down",
-          "live": false,
-          "form": [
-            "P",
-            "P",
-            "P",
-            "E",
-            "G"
-          ]
-        },
-        {
-          "rank": 31,
-          "team": "50062",
-          "played": 5,
-          "won": 1,
-          "drawn": 1,
-          "lost": 3,
-          "goalsFor": 4,
-          "goalsAgainst": 9,
-          "goalDifference": -5,
-          "points": 4,
-          "trend": "down",
-          "live": false,
-          "form": [
-            "E",
-            "P",
-            "G",
-            "P",
-            "P"
-          ]
-        },
-        {
-          "rank": 32,
+          "rank": 33,
           "team": "50129",
           "played": 6,
           "won": 1,
@@ -708,7 +729,7 @@
           ]
         },
         {
-          "rank": 33,
+          "rank": 34,
           "team": "52749",
           "played": 6,
           "won": 1,
@@ -729,7 +750,7 @@
           ]
         },
         {
-          "rank": 34,
+          "rank": 35,
           "team": "2609356",
           "played": 6,
           "won": 1,
@@ -738,27 +759,6 @@
           "goalsFor": 7,
           "goalsAgainst": 18,
           "goalDifference": -11,
-          "points": 3,
-          "trend": "down",
-          "live": false,
-          "form": [
-            "G",
-            "P",
-            "P",
-            "P",
-            "P"
-          ]
-        },
-        {
-          "rank": 35,
-          "team": "52277",
-          "played": 5,
-          "won": 1,
-          "drawn": 0,
-          "lost": 4,
-          "goalsFor": 5,
-          "goalsAgainst": 19,
-          "goalDifference": -14,
           "points": 3,
           "trend": "down",
           "live": false,
@@ -782,7 +782,7 @@
           "goalDifference": -21,
           "points": 0,
           "trend": "same",
-          "live": true,
+          "live": false,
           "form": [
             "P",
             "P",
@@ -9742,7 +9742,7 @@
       "matchday": 6,
       "matchdayName": "Jornada 6",
       "date": "2026-12-09T17:45:00Z",
-      "status": "LIVE",
+      "status": "FINISHED",
       "home": "52265",
       "away": "79946",
       "score": {
@@ -9756,7 +9756,7 @@
       "qualified": null,
       "stadium": "La Cartuja de Sevilla",
       "city": "Sevilla",
-      "attendance": null,
+      "attendance": 66937,
       "goals": [],
       "redCards": []
     },
@@ -9766,7 +9766,7 @@
       "matchday": 6,
       "matchdayName": "Jornada 6",
       "date": "2026-12-09T17:45:00Z",
-      "status": "LIVE",
+      "status": "FINISHED",
       "home": "52797",
       "away": "52707",
       "score": {
@@ -9776,7 +9776,7 @@
       "penalties": null,
       "leg": null,
       "aggregate": null,
-      "winner": null,
+      "winner": "52707",
       "qualified": null,
       "stadium": "Národný futbalový štadión",
       "city": "Bratislava",
@@ -9809,19 +9809,41 @@
       "matchday": 6,
       "matchdayName": "Jornada 6",
       "date": "2026-12-09T20:00:00Z",
-      "status": "UPCOMING",
+      "status": "FINISHED",
       "home": "7889",
       "away": "50064",
-      "score": null,
+      "score": {
+        "home": 1,
+        "away": 2
+      },
       "penalties": null,
       "leg": null,
       "aggregate": null,
-      "winner": null,
+      "winner": "50064",
       "qualified": null,
       "stadium": "Anfield",
       "city": "Liverpool",
-      "attendance": null,
-      "goals": [],
+      "attendance": 59997,
+      "goals": [
+        {
+          "teamId": "7889",
+          "player": "Florian Wirtz",
+          "minute": "60'",
+          "type": "goal"
+        },
+        {
+          "teamId": "50064",
+          "player": "Pepê",
+          "minute": "80'",
+          "type": "goal"
+        },
+        {
+          "teamId": "50064",
+          "player": "Borja Sainz",
+          "minute": "89'",
+          "type": "goal"
+        }
+      ],
       "redCards": []
     },
     {
@@ -9830,19 +9852,59 @@
       "matchday": 6,
       "matchdayName": "Jornada 6",
       "date": "2026-12-09T20:00:00Z",
-      "status": "UPCOMING",
+      "status": "FINISHED",
       "home": "52280",
       "away": "50051",
-      "score": null,
+      "score": {
+        "home": 2,
+        "away": 4
+      },
       "penalties": null,
       "leg": null,
       "aggregate": null,
-      "winner": null,
+      "winner": "50051",
       "qualified": null,
       "stadium": "Arsenal Stadium",
       "city": "Londres",
-      "attendance": null,
-      "goals": [],
+      "attendance": 58226,
+      "goals": [
+        {
+          "teamId": "50051",
+          "player": "Kylian Mbappé",
+          "minute": "2'",
+          "type": "goal"
+        },
+        {
+          "teamId": "50051",
+          "player": "Yan Diomande",
+          "minute": "4'",
+          "type": "goal"
+        },
+        {
+          "teamId": "52280",
+          "player": "Martin Ødegaard",
+          "minute": "13'",
+          "type": "goal"
+        },
+        {
+          "teamId": "50051",
+          "player": "Kylian Mbappé",
+          "minute": "19'",
+          "type": "goal"
+        },
+        {
+          "teamId": "52280",
+          "player": "Viktor Gyökeres",
+          "minute": "38'",
+          "type": "goal"
+        },
+        {
+          "teamId": "50051",
+          "player": "Jude Bellingham",
+          "minute": "45+3'",
+          "type": "goal"
+        }
+      ],
       "redCards": []
     },
     {
@@ -9851,19 +9913,41 @@
       "matchday": 6,
       "matchdayName": "Jornada 6",
       "date": "2026-12-09T20:00:00Z",
-      "status": "UPCOMING",
+      "status": "FINISHED",
       "home": "52758",
       "away": "50138",
-      "score": null,
+      "score": {
+        "home": 2,
+        "away": 1
+      },
       "penalties": null,
       "leg": null,
       "aggregate": null,
-      "winner": null,
+      "winner": "52758",
       "qualified": null,
       "stadium": "BVB Stadion Dortmund",
       "city": "Dortmund",
-      "attendance": null,
-      "goals": [],
+      "attendance": 81365,
+      "goals": [
+        {
+          "teamId": "50138",
+          "player": "Federico Dimarco",
+          "minute": "44'",
+          "type": "goal"
+        },
+        {
+          "teamId": "52758",
+          "player": "Serhou Guirassy",
+          "minute": "63'",
+          "type": "penalty"
+        },
+        {
+          "teamId": "52758",
+          "player": "Maximilian Beier",
+          "minute": "90+5'",
+          "type": "goal"
+        }
+      ],
       "redCards": []
     },
     {
@@ -9872,10 +9956,13 @@
       "matchday": 6,
       "matchdayName": "Jornada 6",
       "date": "2026-12-09T20:00:00Z",
-      "status": "UPCOMING",
+      "status": "FINISHED",
       "home": "50062",
       "away": "50124",
-      "score": null,
+      "score": {
+        "home": 1,
+        "away": 1
+      },
       "penalties": null,
       "leg": null,
       "aggregate": null,
@@ -9883,8 +9970,21 @@
       "qualified": null,
       "stadium": "PSV Stadion",
       "city": "Eindhoven",
-      "attendance": null,
-      "goals": [],
+      "attendance": 34300,
+      "goals": [
+        {
+          "teamId": "50124",
+          "player": "Alejandro Grimaldo",
+          "minute": "20'",
+          "type": "penalty"
+        },
+        {
+          "teamId": "50062",
+          "player": "Ricardo Pepi",
+          "minute": "86'",
+          "type": "goal"
+        }
+      ],
       "redCards": []
     },
     {
@@ -9893,19 +9993,29 @@
       "matchday": 6,
       "matchdayName": "Jornada 6",
       "date": "2026-12-09T20:00:00Z",
-      "status": "UPCOMING",
+      "status": "FINISHED",
       "home": "50107",
       "away": "75797",
-      "score": null,
+      "score": {
+        "home": 0,
+        "away": 1
+      },
       "penalties": null,
       "leg": null,
       "aggregate": null,
-      "winner": null,
+      "winner": "75797",
       "qualified": null,
       "stadium": "Arena Stuttgart",
       "city": "Stuttgart",
-      "attendance": null,
-      "goals": [],
+      "attendance": 58500,
+      "goals": [
+        {
+          "teamId": "75797",
+          "player": "Ayase Ueda",
+          "minute": "3'",
+          "type": "goal"
+        }
+      ],
       "redCards": []
     },
     {
@@ -9914,10 +10024,13 @@
       "matchday": 6,
       "matchdayName": "Jornada 6",
       "date": "2026-12-09T20:00:00Z",
-      "status": "UPCOMING",
+      "status": "FINISHED",
       "home": "63405",
       "away": "52692",
-      "score": null,
+      "score": {
+        "home": 2,
+        "away": 2
+      },
       "penalties": null,
       "leg": null,
       "aggregate": null,
@@ -9925,8 +10038,33 @@
       "qualified": null,
       "stadium": "Oberösterreich Arena",
       "city": "Linz",
-      "attendance": null,
-      "goals": [],
+      "attendance": 19080,
+      "goals": [
+        {
+          "teamId": "52692",
+          "player": "Mattéo Guendouzi",
+          "minute": "26'",
+          "type": "goal"
+        },
+        {
+          "teamId": "63405",
+          "player": "Samuel Adeniran",
+          "minute": "58'",
+          "type": "goal"
+        },
+        {
+          "teamId": "52692",
+          "player": "Mason Greenwood",
+          "minute": "76'",
+          "type": "goal"
+        },
+        {
+          "teamId": "63405",
+          "player": "Christoph Lang",
+          "minute": "83'",
+          "type": "goal"
+        }
+      ],
       "redCards": []
     },
     {
@@ -9935,19 +10073,47 @@
       "matchday": 6,
       "matchdayName": "Jornada 6",
       "date": "2026-12-09T20:00:00Z",
-      "status": "UPCOMING",
+      "status": "FINISHED",
       "home": "52277",
       "away": "59333",
-      "score": null,
+      "score": {
+        "home": 4,
+        "away": 0
+      },
       "penalties": null,
       "leg": null,
       "aggregate": null,
-      "winner": null,
+      "winner": "52277",
       "qualified": null,
       "stadium": "Stade Bollaert-Delelis",
       "city": "Lens",
-      "attendance": null,
-      "goals": [],
+      "attendance": 37878,
+      "goals": [
+        {
+          "teamId": "52277",
+          "player": "Florian Thauvin",
+          "minute": "20'",
+          "type": "goal"
+        },
+        {
+          "teamId": "52277",
+          "player": "Franjo Ivanović",
+          "minute": "34'",
+          "type": "goal"
+        },
+        {
+          "teamId": "52277",
+          "player": "Andrija Bulatović",
+          "minute": "61'",
+          "type": "goal"
+        },
+        {
+          "teamId": "52277",
+          "player": "Florian Thauvin",
+          "minute": "69'",
+          "type": "goal"
+        }
+      ],
       "redCards": []
     },
     {
@@ -10709,17 +10875,17 @@
   ],
   "scorers": [
     {
+      "name": "Kylian Mbappé",
+      "team": "50051",
+      "goals": 8,
+      "assists": 2,
+      "matches": 6
+    },
+    {
       "name": "Erling Haaland",
       "team": "52919",
       "goals": 6,
       "assists": 0,
-      "matches": 5
-    },
-    {
-      "name": "Kylian Mbappé",
-      "team": "50051",
-      "goals": 6,
-      "assists": 2,
       "matches": 5
     },
     {
@@ -10758,18 +10924,18 @@
       "matches": 6
     },
     {
+      "name": "Serhou Guirassy",
+      "team": "52758",
+      "goals": 5,
+      "assists": 0,
+      "matches": 6
+    },
+    {
       "name": "Harry Kane",
       "team": "50037",
       "goals": 4,
       "assists": 3,
       "matches": 4
-    },
-    {
-      "name": "Ermedin Demirović",
-      "team": "50107",
-      "goals": 4,
-      "assists": 0,
-      "matches": 5
     },
     {
       "name": "Fabián Ruiz",
@@ -10783,13 +10949,6 @@
       "team": "52747",
       "goals": 4,
       "assists": 3,
-      "matches": 5
-    },
-    {
-      "name": "Serhou Guirassy",
-      "team": "52758",
-      "goals": 4,
-      "assists": 0,
       "matches": 5
     },
     {
@@ -10807,6 +10966,13 @@
       "matches": 6
     },
     {
+      "name": "Ermedin Demirović",
+      "team": "50107",
+      "goals": 4,
+      "assists": 0,
+      "matches": 6
+    },
+    {
       "name": "Cucho Hernández",
       "team": "52265",
       "goals": 3,
@@ -10821,13 +10987,6 @@
       "matches": 3
     },
     {
-      "name": "Lautaro Martínez",
-      "team": "50138",
-      "goals": 3,
-      "assists": 1,
-      "matches": 3
-    },
-    {
       "name": "Phil Foden",
       "team": "52919",
       "goals": 3,
@@ -10835,10 +10994,10 @@
       "matches": 3
     },
     {
-      "name": "Alexander Isak",
-      "team": "7889",
+      "name": "Ayase Ueda",
+      "team": "75797",
       "goals": 3,
-      "assists": 1,
+      "assists": 0,
       "matches": 4
     },
     {
@@ -10849,6 +11008,13 @@
       "matches": 4
     },
     {
+      "name": "Lautaro Martínez",
+      "team": "50138",
+      "goals": 3,
+      "assists": 2,
+      "matches": 4
+    },
+    {
       "name": "Michael Olise",
       "team": "50037",
       "goals": 3,
@@ -10856,24 +11022,10 @@
       "matches": 4
     },
     {
-      "name": "Alexis Mac Allister",
+      "name": "Alexander Isak",
       "team": "7889",
       "goals": 3,
-      "assists": 0,
-      "matches": 5
-    },
-    {
-      "name": "Bradley Barcola",
-      "team": "7889",
-      "goals": 3,
-      "assists": 0,
-      "matches": 5
-    },
-    {
-      "name": "Federico Valverde",
-      "team": "50051",
-      "goals": 3,
-      "assists": 0,
+      "assists": 1,
       "matches": 5
     },
     {
@@ -10881,6 +11033,20 @@
       "team": "50080",
       "goals": 3,
       "assists": 0,
+      "matches": 5
+    },
+    {
+      "name": "Matheus Cunha",
+      "team": "52682",
+      "goals": 3,
+      "assists": 0,
+      "matches": 5
+    },
+    {
+      "name": "Ross Barkley",
+      "team": "52683",
+      "goals": 3,
+      "assists": 1,
       "matches": 5
     }
   ],
@@ -10890,7 +11056,7 @@
       "team": "50051",
       "goals": 1,
       "assists": 5,
-      "matches": 3
+      "matches": 4
     },
     {
       "name": "Nico Paz",
@@ -10942,20 +11108,6 @@
       "matches": 4
     },
     {
-      "name": "Kostas Tsimikas",
-      "team": "7889",
-      "goals": 0,
-      "assists": 3,
-      "matches": 4
-    },
-    {
-      "name": "Yvan Dibango",
-      "team": "63405",
-      "goals": 0,
-      "assists": 3,
-      "matches": 4
-    },
-    {
       "name": "Ayoze Pérez",
       "team": "70691",
       "goals": 2,
@@ -10977,6 +11129,13 @@
       "matches": 5
     },
     {
+      "name": "Kostas Tsimikas",
+      "team": "7889",
+      "goals": 0,
+      "assists": 3,
+      "matches": 5
+    },
+    {
       "name": "Ousmane Dembélé",
       "team": "52747",
       "goals": 4,
@@ -10984,8 +11143,8 @@
       "matches": 5
     },
     {
-      "name": "Rio Ngumoha",
-      "team": "7889",
+      "name": "Yvan Dibango",
+      "team": "63405",
       "goals": 0,
       "assists": 3,
       "matches": 5
@@ -11005,6 +11164,20 @@
       "matches": 6
     },
     {
+      "name": "Fábio Silva",
+      "team": "52758",
+      "goals": 1,
+      "assists": 3,
+      "matches": 6
+    },
+    {
+      "name": "Florian Thauvin",
+      "team": "52277",
+      "goals": 3,
+      "assists": 3,
+      "matches": 6
+    },
+    {
       "name": "Maghnes Akliouche",
       "team": "52747",
       "goals": 1,
@@ -11015,6 +11188,20 @@
       "name": "Matías Soulé",
       "team": "50137",
       "goals": 1,
+      "assists": 3,
+      "matches": 6
+    },
+    {
+      "name": "Rio Ngumoha",
+      "team": "7889",
+      "goals": 0,
+      "assists": 3,
+      "matches": 6
+    },
+    {
+      "name": "Yan Diomande",
+      "team": "50051",
+      "goals": 2,
       "assists": 3,
       "matches": 6
     },
@@ -11038,27 +11225,6 @@
       "goals": 1,
       "assists": 2,
       "matches": 3
-    },
-    {
-      "name": "Deniz Undav",
-      "team": "50107",
-      "goals": 1,
-      "assists": 2,
-      "matches": 5
-    },
-    {
-      "name": "Fábio Silva",
-      "team": "52758",
-      "goals": 1,
-      "assists": 2,
-      "matches": 5
-    },
-    {
-      "name": "Gabriel Jesus",
-      "team": "50080",
-      "goals": 2,
-      "assists": 2,
-      "matches": 5
     }
   ],
   "teams": {
